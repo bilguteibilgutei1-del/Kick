@@ -1,0 +1,2 @@
+# Kick
+Auto points
